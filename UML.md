@@ -4,7 +4,7 @@ Some details have been left out avoid unnecessarily cluttering the diagrams and 
 
 ---
 
-####Model
+###Model
 
 ![Model](images/model.jpeg)
 
@@ -16,6 +16,6 @@ In this diagram, take a look, in partifcular, at `ModelDef` and `ModelInst`. A *
 
 ---
 
-####Book
+###Book
 
 ![Book](images/book.jpeg)

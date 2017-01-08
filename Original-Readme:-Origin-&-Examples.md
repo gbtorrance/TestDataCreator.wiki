@@ -2,7 +2,7 @@ TestDataCreator (TDC) is a tool designed to help non-technical users easily crea
 
 ![screenshot1](https://cloud.githubusercontent.com/assets/16735709/13554422/742b89f0-e375-11e5-9f1a-1164e6ebb730.JPG)
 
-#### An origin story
+### An origin story
 
 TestDataCreator was originally created to support the testing of a State Revenue agency's 'Modernized eFile' ('MeF') implementation. At the most basic level, MeF is a standard defining how electronically-filed tax returns should be submitted to the IRS or State Revenue agencies. It was created by the IRS to support the filing of Federal returns, and was later adopted by State Revenue agencies for the filing of State returns (http://www.statemef.com/). There are currently a number of implementations of the MeF standard in use at various State Revenue agencies.
 
@@ -12,13 +12,13 @@ MeF tax returns are made up of one or more -- often extremely complex -- XML tax
 
 TestDataCreator was created to address this need. Most people with an in-depth knowledge of taxation likely do not know how to manually create XML files. But a significant percentage of the population know how to use Microsoft Excel. And therein lies the key to solving the MeF testing problem. But, why stop with MeF? Almost any XML files can be created using a similar approach.
 
-#### A little disclaimer
+### A little disclaimer
 Earlier versions of TestDataCreator are being used successfully by *two* State Revenue agencies for testing MeF systems. However, the open-source version available on GitHub is still an 'work in progress'. (Code from earlier versions is gradually being refactored and improved for the open-source version.) Though the open-source version is far from complete, it might be helpful to get a sense for where this project is headed. With that goal in mind, the samples below were generated using *earlier* implementations of the tool. Ultimately, though, the open-source version will support everything the earlier versions support, and much more.
 
-#### I'm bored, details please
+### I'm bored, details please
 TestDataCreator is a tool that uses XML schemas (XSD) and Microsoft Excel to support the creation and validation of XML test files. It is written in Java, and makes use of various libraries, including Apache Xerces (for XML schema processing) and Apache POI (for Excel file processing).
 
-#### Hmmm, that doesn't help much. How would it be used?
+### Hmmm, that doesn't help much. How would it be used?
 TestDataCreator would typically be used as follows:
 
 - Start with a set of XML schema files.
@@ -37,7 +37,7 @@ TestDataCreator would typically be used as follows:
 - Once a user is comfortable that the 'test cases' in a 'book' are ready for testing, they can use TestDataCreator to generate 'test case' XML files, which can then be loaded into the system to be tested.
 - Wash, rinse, repeat.
 
-#### I'm a visual learner. Show me!
+### I'm a visual learner. Show me!
 Sure, why not. Here are a few sample screenshots (with comments) ...
 
 ![screenshot1](https://cloud.githubusercontent.com/assets/16735709/13554422/742b89f0-e375-11e5-9f1a-1164e6ebb730.JPG)
