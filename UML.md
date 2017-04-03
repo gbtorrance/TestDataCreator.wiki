@@ -4,7 +4,7 @@ Some details have been left out to avoid unnecessarily cluttering the diagrams a
 
 ---
 
-###Model
+### Model
 
 ![Model](images/model.jpeg)
 
@@ -16,7 +16,7 @@ A *Model* is a hierarchical representation of a particular XML `Schema` beginnin
 
 ---
 
-###Book
+### Book
 
 ![Book](images/book.jpeg)
 
